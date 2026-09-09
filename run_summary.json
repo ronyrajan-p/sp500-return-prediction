@@ -1,0 +1,80 @@
+{
+  "target": "target_5d_return",
+  "horizon_days": 5,
+  "n_features": 32,
+  "features": [
+    "rsi",
+    "d_return",
+    "volume_change",
+    "r_lag1",
+    "r_lag2",
+    "r_lag3",
+    "r_lag4",
+    "r_lag5",
+    "v_lag1",
+    "v_lag2",
+    "v_lag3",
+    "v_lag4",
+    "v_lag5",
+    "trend",
+    "macd",
+    "macd_signal",
+    "macd_diff",
+    "stoch",
+    "momentum",
+    "close_position",
+    "price_range",
+    "atr_pct",
+    "bb_width",
+    "bb_position",
+    "ema_sma_ratio",
+    "macd_cross",
+    "rsi_overbought",
+    "rsi_oversold",
+    "volume_zscore",
+    "volatility_10d",
+    "trend_3d",
+    "trend_5d"
+  ],
+  "train_rows": 1455,
+  "test_rows": 364,
+  "best_model_by_test_mae": "random_forest",
+  "performance": [
+    {
+      "model": "random_forest",
+      "test_mae": 0.01458690943707207,
+      "test_rmse": 0.018091694654571427,
+      "test_r2": -0.06309228142805123,
+      "test_directional_accuracy": 0.5467032967032966,
+      "cv_mae_mean": 0.018517195848235395,
+      "cv_mae_std": 0.00668702533219375
+    },
+    {
+      "model": "ridge_regression",
+      "test_mae": 0.014651317518239861,
+      "test_rmse": 0.01810361767021477,
+      "test_r2": -0.06449396798647222,
+      "test_directional_accuracy": 0.5741758241758241,
+      "cv_mae_mean": 0.021342692255626256,
+      "cv_mae_std": 0.007253820538852143
+    },
+    {
+      "model": "linear_regression",
+      "test_mae": 0.014687976936594608,
+      "test_rmse": 0.01814188368470529,
+      "test_r2": -0.06899881253860518,
+      "test_directional_accuracy": 0.5714285714285714,
+      "cv_mae_mean": 0.021913947811288137,
+      "cv_mae_std": 0.007779093758738279
+    },
+    {
+      "model": "gradient_boosting",
+      "test_mae": 0.01528286642247984,
+      "test_rmse": 0.018804100867188308,
+      "test_r2": -0.1484645935131581,
+      "test_directional_accuracy": 0.5302197802197802,
+      "cv_mae_mean": 0.01992729406990823,
+      "cv_mae_std": 0.007511621944652674
+    }
+  ]
+}
