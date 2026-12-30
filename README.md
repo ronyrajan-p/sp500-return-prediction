@@ -48,4 +48,4 @@ joblib
 ```
 
 ## Data
-`engineered_data.csv` is not included in this repo due to size. [Describe your data source here.]
+`engineered_data.csv` is not included in this repo due to size.
